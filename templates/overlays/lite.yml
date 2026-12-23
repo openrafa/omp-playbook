@@ -1,0 +1,7 @@
+mcp:
+  allowedServers:
+  - __none__
+skills:
+  enabled: false
+lsp:
+  enabled: false

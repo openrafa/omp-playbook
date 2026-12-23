@@ -1,0 +1,9 @@
+mcp:
+  allowedServers:
+  - obsidian-example
+  - edgeone-pages
+retry:
+  waitForUsageReset: true
+codexResets:
+  autoRedeem5h: 'no'
+  autoRedeemWeekly: 'no'

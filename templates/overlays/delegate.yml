@@ -1,0 +1,11 @@
+mcp:
+  allowedServers:
+  - delegate-agent
+  enableProjectConfig: false
+  shared: false
+  startupTimeoutMs: 0
+skills:
+  # Replace with the absolute path to a folder containing ONLY the symlink
+  # to your delegation skill so sibling skills do not leak into this scene.
+  customDirectories:
+  - /path/to/omp-home/overlays/delegate-skills

@@ -1,0 +1,8 @@
+mcp:
+  allowedServers:
+  - context7
+retry:
+  waitForUsageReset: true
+codexResets:
+  autoRedeem5h: 'no'
+  autoRedeemWeekly: 'no'

@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Secrets / local state (never commit live configs)
+.env
+.env.*
+!.env.example
+*.pem
+*.token
+*.db
+*.db-shm
+*.db-wal
+*.enc
+mcp.json
+config.yml
+models.yml

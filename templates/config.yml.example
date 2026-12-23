@@ -1,0 +1,20 @@
+# Copy to ~/.omp/agent/config.yml and customize for your subscriptions.
+auth:
+  broker:
+    url: http://127.0.0.1:8765
+modelRoles:
+  default: <provider>/<model>:<thinking-level>
+symbolPreset: unicode
+theme:
+  dark: dark-tokyo-night
+  light: light-tokyo-night
+setupVersion: 3
+hideThinkingBlock: true
+memory:
+  backend: local
+update:
+  auto: false
+mcp:
+  # Empty list [] means unrestricted in OMP; use an unregistered sentinel for zero MCPs.
+  allowedServers:
+  - __none__

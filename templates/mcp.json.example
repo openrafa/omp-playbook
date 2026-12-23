@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "context7": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp@latest"]
+    },
+    "edgeone-pages": {
+      "type": "http",
+      "url": "https://mcp-on-edge.edgeone.site/mcp-server"
+    },
+    "obsidian-example": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "obsidian-mcp-server@latest"],
+      "env": {
+        "OBSIDIAN_API_KEY": "${OBSIDIAN_API_KEY}",
+        "OBSIDIAN_BASE_URL": "https://127.0.0.1:27124"
+      }
+    },
+    "delegate-agent": {
+      "type": "stdio",
+      "command": "/path/to/python3",
+      "args": ["/path/to/delegate-mcp/mcp_server.py"]
+    }
+  }
+}
