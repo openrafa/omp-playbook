@@ -43,4 +43,4 @@ bash scripts/validate.sh
 
 ## 许可
 
-MIT License — Copyright (c) 2026 [Cyame](https://github.com/Cyame)，详见 [`LICENSE`](LICENSE)。
+MIT + NO CLAUDE License（[MITNC-1.0](LICENSE)，`LicenseRef-MITNC-1.0`）— Copyright (c) 2026 [Cyame](https://github.com/Cyame)。
